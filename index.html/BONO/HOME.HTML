@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eman El-Bahy English School</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home" data-protected>
+
+  <header class="nav">
+    <a class="nav-brand" href="home.html"><span class="logo-dot">Aa</span><span data-i18n="brand"></span></a>
+    <nav class="nav-links">
+      <a href="home.html" class="active" data-i18n="nav_home"></a>
+      <a href="prices.html" data-i18n="nav_prices"></a>
+    </nav>
+    <div class="nav-actions">
+      <button class="lang-btn" type="button" data-lang-toggle></button>
+      <button class="link-btn" type="button" id="logoutBtn" data-i18n="nav_logout"></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <p class="welcome"><span data-i18n="welcome"></span> <strong id="userName"></strong></p>
+        <h1 data-i18n="hero_title"></h1>
+        <p class="lead" data-i18n="hero_text"></p>
+        <a class="btn btn-primary" href="prices.html" data-i18n="hero_cta"></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="bubble bubble-1">Hello!</div>
+        <div class="bubble bubble-2" lang="ar">أهلاً بيك</div>
+        <div class="bubble bubble-3">Speak up</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 data-i18n="why_title"></h2>
+      <div class="features">
+        <article><h3 data-i18n="f1_t"></h3><p data-i18n="f1_d"></p></article>
+        <article><h3 data-i18n="f2_t"></h3><p data-i18n="f2_d"></p></article>
+        <article><h3 data-i18n="f3_t"></h3><p data-i18n="f3_d"></p></article>
+      </div>
+    </section>
+
+    <section class="section stages">
+      <h2 data-i18n="stages_title"></h2>
+      <ul>
+        <li><strong data-i18n="stage_primary"></strong><span data-i18n="stage_primary_d"></span></li>
+        <li><strong data-i18n="stage_prep"></strong><span data-i18n="stage_prep_d"></span></li>
+        <li><strong data-i18n="stage_sec"></strong><span data-i18n="stage_sec_d"></span></li>
+      </ul>
+      <a class="btn btn-dark" href="prices.html" data-i18n="see_prices"></a>
+    </section>
+  </main>
+
+  <footer class="footer"><span data-i18n="brand"></span> &copy; <span id="year"></span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
